@@ -27,22 +27,16 @@ Riceify is a modern, high-performance rice manager for Linux systems. It allows 
 - [Troubleshooting](Troubleshooting.md) - Common issues and solutions
 
 ### Advanced Topics
-- [Advanced Configuration](Advanced-Configuration.md) - Deep dive into configuration options
 - [Logging and Debugging](Logging-Debugging.md) - Using logs for troubleshooting
 - [Custom File Patterns](Custom-File-Patterns.md) - Define what gets backed up
-- [Cloud Integration](Cloud-Integration.md) - Sync with cloud storage
 
 ### Development
 - [Contributing](Contributing.md) - How to contribute to Riceify
 - [Building from Source](Building-from-Source.md) - Compile Riceify yourself
 - [API Reference](API-Reference.md) - Developer documentation
-- [Architecture](Architecture.md) - System design and components
 
 ### Community
-- [FAQ](FAQ.md) - Frequently asked questions
-- [Best Practices](Best-Practices.md) - Recommended usage patterns
-- [Examples](Examples.md) - Real-world usage examples
-- [Community Resources](Community-Resources.md) - Links and resources
+TODO
 
 ## 🎯 Quick Navigation
 
